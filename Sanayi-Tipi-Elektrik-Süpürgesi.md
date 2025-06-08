@@ -1,0 +1,1 @@
+[Sanayi Tipi Elektrik Süpürgesi](https://www.pakmakina.com/k/sanayi-tipi-elektrik-supurgesi) almak isteyenler için hazırlanmış bir site. 
